@@ -1,0 +1,4 @@
+GPU: Tesla T4, driver 580.82.07, 15360 MiB
+nvcc: cuda_13.0.r13.0/compiler.36424714_0
+Build: nvcc -O3 -std=c++17 -arch=native rmsnorm.cu
+Platform: Google Colab, 2026-12-20
